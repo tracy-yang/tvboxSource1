@@ -1,5 +1,5 @@
 {
-  "spider": "./jar/spider.jar;md5;7e98618e2c901051171089982f3a564c",
+  "spider": "./jar/spider.jar;md5;f30709a53c0cddd1504477a50e6b7db2",
   "lives": [
     {"name": "live","boot": false,"type": 0,"url": "./tv.txt","playerType": 2,"ua": "okhttp/3.8.1","timeout": 20,"epg": "https://epg.cdn.loc.cc/?ch={name}&date={date}","logo": "https://logo.wyfc.qzz.io/{name}.png"}
   ],
